@@ -4,4 +4,4 @@
 
 ## 설치
 
-[설치 파일 받기 (1.4.6)](https://github.com/chs-orphee/orphee-fm/raw/main/orphee-ai-fm-1.4.6.apk)를 휴대폰에서 눌러 받은 뒤 여세요.
+[설치 파일 받기 (1.4.7)](https://github.com/chs-orphee/orphee-fm/raw/main/orphee-ai-fm-1.4.7.apk)를 휴대폰에서 눌러 받은 뒤 여세요.
