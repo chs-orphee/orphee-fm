@@ -4,4 +4,4 @@
 
 ## 설치
 
-[최신 버전 받기](https://github.com/chs-orphee/orphee-fm/releases/latest)에서 `.apk` 파일을 받아 휴대폰에서 여세요.
+[내려받는 곳](https://cafework.co.kr/orphee-fm/)에서 설치 파일을 받아 휴대폰에서 여세요.
